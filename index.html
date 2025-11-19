@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./public/assets/images/logo/favicon.png" type="image/gif" sizes="16x16">
+    <title>Dashboard</title>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="./public/lib/fontawesome/css/all.min.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="./public/assets/css/style.css">
+</head>
+
+<body class="bg-primary-3 text-base">
+    <!-- Preloader Start -->
+    <div class="preloader h-full fixed w-full z-50 bg-white transition duration-300">
+        <img src="./public/assets/images/logo/logo.png" class="max-w-[20rem] block absolute top-2/4 left-2/4 transform -translate-x-2/4 -translate-y-2/4" alt="Logo">
+    </div>
+    <!-- Preloader End -->
+    <div class="flex flex-no-wrap">
+
+        <!-- Sidebar starts -->
+        <aside class="bg-white w-80 pt-8 fixed lg:relative bg-gray-800 h-screen lg:flex flex-col justify-between -translate-x-full lg:translate-x-0 transition-transform duration-500 z-10" id="sidebar">
+            <nav class="px-8">
+                <div class="flex items-center justify-between">
+                    <a href="./index.html">
+                        <img class="max-w-[7rem]" src="./public/assets/images/logo/logo.png" alt="Logo">
+                    </a>
+                    <button id="closeSideBar" class="text-primary lg:hidden">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <ul class="mt-10">
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="./index.html" class="nav-link active">
+                            <span class="flex items-center text-base"><i class="fas fa-home w-6 flex items-center"></i> Overview </span>
+                        </a>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown1">
+                            <span class="flex items-center text-base"><i class="fas fa-layer-group w-6 flex items-center"></i> Reports</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element1">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/sales-report.html">Sales Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/marketing-report.html">Marketing Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/financial.html">Financial Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/client-insights.html">Client Insights</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown2">
+                            <span class="flex items-center text-base"><i class="fas fa-chart-pie w-6 flex items-center"></i> Analytics</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element2">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/trend.html">Trend Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/cohort.html">Cohort Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/funnel.html">Funnel Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/segments.html">Segments</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown3">
+                            <span class="flex items-center text-base"><i class="fas fa-database w-6 flex items-center"></i> Data Sources</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element3">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/sales.html">Sales Data</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/marketing.html">Marketing Data</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/client.html">Client Data</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown4">
+                            <span class="flex items-center text-base"><i class="fas fa-cog w-6 flex items-center"></i> Setting</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element4">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/general-setting.html">General Setting</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/display-parformance.html">Display Performance</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/datasource.html">Data Sources</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/security.html">Security</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown5">
+                            <span class="flex items-center text-base"><i class="fas fa-question-circle w-6 flex items-center"></i> Help</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element5">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/documentation.html">Documentation</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/support.html">Support</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/faq.html">FAQ</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500 capitalize" href="./pages/profile.html">profile</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="./pages/landing.html" class="nav-link">
+                            <span class="flex items-center text-base"><i class="fas fa-file w-6 flex items-center"></i> landing page</span>
+                        </a>
+                    </li>
+                    <!-- menu item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="./pages/blank.html" class="nav-link">
+                            <span class="flex items-center text-base"><i class="far fa-file w-6 flex items-center"></i> Blank Page </span>
+                        </a>
+                    </li>
+                    <!-- menu item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown5">
+                            <span class="flex items-center text-base"><i class="fas fa-unlock-alt w-6 flex items-center"></i> Authentication</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element5">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/login.html">Login</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="./pages/registration.html">SignUp</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500 capitalize" href="./pages/forgot.html">Forget Password</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Pro Banner -->
+            <div class="p-6">
+                <div class="bg-primary bg-[url('../../../public/assets/images/pro-shep.png')] bg-no-repeat bg-cover text-center w-full rounded-std px-4 py-6">
+                    <img class="w-10 mx-auto mb-3 object-cover" src="./public/assets/images/logo/logo-sm-white.png" alt="logo">
+                    <h5 class="text-xl text-white font-bold mb-2">Data Ai Pro</h5>
+                    <p class="text-sm text-white mb-3">Get access to all features on Data Ai </p>
+                    <button class="bg-white w-full py-2 rounded-std-1/2 font-semibold text-primary">Upgrade Plan</button>
+                </div>
+            </div>
+            <!-- Pro Banner -->
+
+        </aside>
+
+        <!-- Main Body -->
+        <aside class="px-4 md:px-6 lg:px-8 w-full overflow-y-auto">
+            <!-- Top Navbar -->
+            <nav class="py-2 mt-3">
+                <div class="flex items-center justify-between">
+                    <div class="lg:hidden">
+                        <button class="bg-white text-primary hover:bg-primary hover:text-white rounded-std transition-colors shadow-std py-2 px-3" id="openSideBar">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+
+                    <div class="hidden lg:flex items-center">
+                        <h2 class="text-2xl text-primary font-bold leading-normal">Dashboard</h2>
+                    </div>
+
+                    <div class="flex items-center">
+                        <!-- Search Input -->
+                        <div class="hidden md:flex">
+                            <form class="validation" novalidate>
+                                <div class="bg-white rounded-std flex items-center w-full xl:w-80">
+                                    <input type="text" autocomplete="off" class="bg-white font-normal w-full h-auto flex items-center px-2 py-3 text-sm rounded-std-1/2 border border-transparent focus:outline-none form-control" name="search" placeholder="Search" required data-error-message="Please enter a valid text." >
+
+                                    <span class="bg-white rounded-std p-1">
+                                        <button class="bg-primary-2 text-primary px-3 py-2 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors" type="submit"><i class="fas fa-search"></i></button>
+                                    </span>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="flex md:hidden relative dropdown">
+                            <button class="bg-white text-primary hover:bg-primary hover:text-white rounded-std transition-colors shadow-std py-2 px-3" data-dropdown-label="btn"><i class="fas fa-search"></i></button>
+
+                            <div class="absolute right-0 top-10 hidden border rounded border-primary-1 w-44 mt-2" data-dropdown-item="item">
+                                <form class="validation" novalidate>
+                                    <div class="bg-white rounded-std flex items-center">
+                                        <input type="text" autocomplete="off" class="bg-white font-normal h-auto flex items-center px-2 py-3 text-sm rounded-std-1/2 border border-transparent focus:outline-none min-w-[300px]" name="search" placeholder="Search" required data-error-message="Please enter a valid text." >
+ 
+                                        <span class="bg-white rounded-std p-1">
+                                            <button class="bg-primary-2 text-primary px-3 py-2 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors" type="submit"><i class="fas fa-search"></i></button>
+                                        </span>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <!-- Search Input -->
+
+                        <!-- Profile Menu -->
+                        <div class="relative dropdown ml-6">
+                            <button data-dropdown-label="btn" class="flex items-center text-sm bg-white shadow-std p-2 rounded-std focus:outline-none transition duration-150 ease-in-out">
+                                <img class="rounded-std h-8 w-8 object-cover" src="./public/assets/images/avatar/man-1.png" alt="logo">
+                                <span class="ml-2 text-sm font-semibold hidden lg:block">Leslie Alexander</span>
+                                <span class="ml-2 text-primary">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="px-4 w-[10rem] lg:w-full border-t border-primary-1 bg-white absolute rounded-std-b right-0 top-1 text-left shadow-std mt-10 hidden" data-dropdown-item="item">
+                                <li class="text-global hover:text-primary transition-colors duration-500 text-base pt-2">
+                                    <a href="./pages/profile.html">
+                                        <i class="fas fa-user"></i>
+                                        <span class="ml-2">User Profile</span>
+                                    </a>
+                                </li>
+                                <li class="text-global hover:text-primary transition-colors duration-500 text-base pt-2 last:pb-2">
+                                    <a href="#">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        <span class="ml-2">Log Out</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Profile Menu -->
+
+                    </div>
+                </div>
+            </nav>
+            <!-- Top Navbar -->
+
+
+            <div class="py-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 xxl:grid-cols-4 gap-6 mb-8">
+                    <!-- Total Visitors -->
+                    <div class="card">
+                        <div class="card-header border-b border-primary-1 pb-4">
+                            <div class="flex items-center justify-between">
+                                <h5 class="text-lg text-secondary font-semibold inline-flex items-center">
+                                    <span class="bg-primary-1 rounded-std-1/2 text-primary w-9 h-9 flex items-center justify-center mr-2">
+                                        <i class="fas fa-users"></i>
+                                    </span>
+                                    Total Visitors
+                                </h5>
+                                <i class="fas fa-ellipsis-h text-info-1"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-2xl text-primary font-bold mb-4">2,01,620</h4>
+                    
+                            <div class="flex items-center">
+                                <span class="py-1 px-2 font-semibold bg-success-1 text-sm text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex items-center justify-center mr-2"><i class="fas fa-arrow-up mr-2"></i> 2.31%</span>
+                                <p class="text-sm font-semibold">From Last Month</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Total Visitors -->
+                    
+                    <!-- Total Clicks -->
+                    <div class="card">
+                        <div class="card-header border-b border-primary-1 pb-4">
+                            <div class="flex items-center justify-between">
+                                <h5 class="text-lg text-secondary font-semibold inline-flex items-center">
+                                    <span class="bg-primary-1 rounded-std-1/2 text-primary w-9 h-9 flex items-center justify-center mr-2">
+                                        <i class="fas fa-mouse"></i>
+                                    </span>
+                                    Total Clicks
+                                </h5>
+                                <i class="fas fa-ellipsis-h text-info"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-2xl text-primary font-bold mb-4">1,96,325</h4>
+                    
+                            <div class="flex items-center">
+                                <span class="py-1 px-2 font-semibold bg-success-1 text-sm text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex items-center justify-center mr-2"><i class="fas fa-arrow-up mr-2"></i> 5.93%</span>
+                                <p class="text-sm font-semibold">From Last Month</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Total Clicks -->
+                    
+                    <!-- Commission -->
+                    <div class="card">
+                        <div class="card-header border-b border-primary-1 pb-4">
+                            <div class="flex items-center justify-between">
+                                <h5 class="text-lg text-secondary font-semibold inline-flex items-center">
+                                    <span class="bg-primary-1 rounded-std-1/2 text-primary w-9 h-9 flex items-center justify-center mr-2">
+                                        <i class="fas fa-file-invoice-dollar"></i>
+                                    </span>
+                                    Commission
+                                </h5>
+                                <i class="fas fa-ellipsis-h text-info"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-2xl text-primary font-bold mb-4">1,20,145</h4>
+                    
+                            <div class="flex items-center">
+                                <span class="py-1 px-2 font-semibold bg-success-1 text-sm text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex items-center justify-center mr-2"><i class="fas fa-arrow-up mr-2"></i> 9.05%</span>
+                                <p class="text-sm font-semibold">From Last Month</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Commission -->
+                    
+                    <!-- Bounce Rate -->
+                    <div class="card">
+                        <div class="card-header border-b border-primary-1 pb-4">
+                            <div class="flex items-center justify-between">
+                                <h5 class="text-lg text-secondary font-semibold inline-flex items-center">
+                                    <span class="bg-primary-1 rounded-std-1/2 text-primary w-9 h-9 flex items-center justify-center mr-2">
+                                        <i class="fas fa-chart-line"></i>
+                                    </span>
+                                    Bounce Rate
+                                </h5>
+                                <i class="fas fa-ellipsis-h text-info"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h4 class="text-2xl text-primary font-bold mb-4">2,01,620</h4>
+                    
+                            <div class="flex items-center">
+                                <span class="py-1 px-2 font-semibold bg-danger-1 text-danger text-sm hover:text-white hover:bg-danger rounded-std transition-colors duration-500 inline-flex items-center justify-center mr-2"><i class="fas fa-arrow-down mr-2"></i> 1.03%</span>
+                                <p class="text-sm font-semibold">From Last Month</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Bounce Rate -->
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mb-8">
+                    <!-- Net Worth -->
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="grid grid-cols-1 md:grid-cols-2 items-center">
+                                <h4 class="text-xl text-secondary font-semibold">
+                                    Net Worth
+                                </h4>
+                    
+                                <div class="flex justify-end mt-3 md:mt-0">
+                                    <select class="form-control py-1 w-24 text-info mr-2 text-xs font-semibold" name="month" id="month">
+                                        <option value="1">Sprint</option>
+                                        <option value="2">Sprint1</option>
+                                        <option value="3">Sprint2</option>
+                                        <option value="4">Sprint3</option>
+                                    </select>
+
+                                    <select class="form-control py-1 w-24 text-info mr-2 text-xs font-semibold" name="month" id="month2">
+                                        <option value="1">Jan</option>
+                                        <option value="2">Feb</option>
+                                        <option value="3">March</option>
+                                        <option value="4">Apr</option>
+                                        <option value="5">May</option>
+                                        <option value="6">June</option>
+                                        <option value="7">July</option>
+                                        <option value="8">Aug</option>
+                                        <option value="9">Sep</option>
+                                        <option value="10">Oct</option>
+                                        <option value="11">Nov</option>
+                                        <option value="12">De</option>
+                                    </select>
+                    
+                                    <select class="form-control text-info py-1 w-24 text-xs font-semibold" name="timeFormat" id="timeFormat4">
+                                        <option value="2022">2022</option>
+                                        <option value="2023">2023</option>
+                                        <option value="2024">2024</option>
+                                    </select>  
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div id="d2c_NetWorth"></div>
+                        </div>
+                    </div>
+                    <!-- Net Worth -->
+                    
+                    <!-- Performance -->
+                    <div class="card">
+                        <div class="card-header">
+                            <div class="grid md:grid-cols-2 items-center">
+                                <h4 class="text-xl text-secondary font-semibold">
+                                    Performance
+                                </h4>
+                    
+                                <div class="flex justify-start md:justify-end mt-3 md:mt-0">
+                                    <select class="form-control text-info py-1 w-20 text-xs font-semibold" name="timeFormat" id="timeFormat2">
+                                        <option value="2022">2022</option>
+                                        <option value="2023">2023</option>
+                                        <option value="2024">2024</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div id="d2c_Performance"></div>
+                        </div>
+                    </div>
+                    <!-- Performance -->
+                </div>
+
+                <div class="grid grid-cols-12 gap-6 mb-8">
+                    <!-- Traffic Sources -->
+                    <div class="card col-start-1 col-span-12 xxl:col-span-4">
+                        <div class="card-header">
+                            <div class="grid grid-cols-1 md:grid-cols-2 items-center">
+                                <h4 class="text-xl text-secondary font-semibold">
+                                    Traffic Sources
+                                </h4>
+                    
+                                <div class="inline-flex items-center justify-start md:justify-end mt-3 md:mt-0">
+                                    <select class="form-control py-1 w-24 text-info mr-2 text-xs font-semibold" name="month" id="month3">
+                                        <option value="1">Jan</option>
+                                        <option value="2">Feb</option>
+                                        <option value="3">March</option>
+                                        <option value="4">Apr</option>
+                                        <option value="5">May</option>
+                                        <option value="6">June</option>
+                                        <option value="7">July</option>
+                                        <option value="8">Aug</option>
+                                        <option value="9">Sep</option>
+                                        <option value="10">Oct</option>
+                                        <option value="11">Nov</option>
+                                        <option value="12">De</option>
+                                    </select>
+                                
+                                    <select class="form-control text-info py-1 w-24 text-xs font-semibold" name="timeFormat" id="timeFormat5">
+                                        <option value="2022">2022</option>
+                                        <option value="2023">2023</option>
+                                        <option value="2024">2024</option>
+                                    </select>  
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="progress mb-6">
+                                <div class="text-base text-primary font-semibold flex items-center justify-between mb-2"><span>Google</span><span class="text-info">89,528</span></div>
+                                <div class="w-full bg-primary-1 rounded-std-1/2 h-3 dark:bg-gray-700">
+                                    <div class="bg-primary h-3 rounded-std-1/2" style="width: 89%"></div>
+                                </div>
+                            </div>
+                            <div class="progress mb-6">
+                                <div class="text-base text-primary font-semibold flex items-center justify-between mb-2"><span>Social Media</span><span class="text-info">57,658</span></div>
+                                <div class="w-full bg-primary-1 rounded-std-1/2 h-3 dark:bg-gray-700">
+                                    <div class="bg-secondary h-3 rounded-std-1/2" style="width: 57%"></div>
+                                </div>
+                            </div>
+                            <div class="progress mb-6">
+                                <div class="text-base text-primary font-semibold flex items-center justify-between mb-2"><span>Direct Message</span><span class="text-info">22,717</span></div>
+                                <div class="w-full bg-primary-1 rounded-std-1/2 h-3 dark:bg-gray-700">
+                                    <div class="bg-success h-3 rounded-std-1/2" style="width: 22%"></div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center justify-between">
+                                <p>10K</p>
+                                <p>20K</p>
+                                <p>40K</p>
+                                <p>60K</p>
+                                <p>80K</p>
+                                <p>100K</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Traffic Sources -->
+                    
+                    <!-- Client Responds-->
+                    <div class="card col-start-1 col-span-12 xl:col-span-6 xxl:col-span-4 xxl:col-start-5">
+                        <div class="card-header">
+                            <div class="grid grid-cols-2 items-center gap-6">
+                                <h4 class="text-xl text-secondary font-semibold">
+                                    New User
+                                </h4>
+                    
+                                <div class="flex justify-end">
+                                    <i class="fas fa-ellipsis-h text-info"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div id="d2c_NewUser"></div>
+                        </div>
+                    </div>
+                    <!-- Client Responds-->
+
+                    <!-- Responds -->
+					<div class="card col-start-1 col-span-12 xl:col-span-6 xxl:col-span-4 xl:col-start-7 xxl:col-start-9">
+						<div class="card-header">
+							<div class="grid grid-cols-1 md:grid-cols-2 items-center">
+								<h4 class="text-xl text-secondary font-semibold">Client Responds</h4>
+					
+								<div class="flex justify-start md:justify-end mt-3 md:mt-0">
+									<button class="px-4 py-1 text-info-1 font-semibold rounded-std border border-primary-1  hover:bg-primary hover:text-white transition-colors delay-300">View Details</button>
+								</div>
+							</div>
+						</div>
+						<div class="card-body">
+							<div id="d2c_respondChart">
+							</div>
+						</div>
+					</div>
+					<!-- Responds -->
+                </div>
+
+                <div class="grid grid-cols-1 xl:grid-cols-4 gap-6 mb-8">
+                    <div class="card col-span-1 lg:col-span-2 xxl:col-span-1">
+                        <div class="card-header">
+                            <div class="grid grid-cols-1 xxl:grid-cols-2 gap-4 md:gap-6 items-center justify-between">
+                                <div>
+                                    <h4 class="text-lg font-semibold text-secondary">User Rating</h4>
+                                </div>
+                                <div class="inline-flex items-center justify-start xxl:justify-end">
+                                    <select class="form-control py-1 w-28 text-info mr-2 text-xs font-semibold" name="month" id="month4">
+                                        <option value="1">Jan</option>
+                                        <option value="2">Feb</option>
+                                        <option value="3">March</option>
+                                        <option value="4">Apr</option>
+                                        <option value="5">May</option>
+                                        <option value="6">June</option>
+                                        <option value="7">July</option>
+                                        <option value="8">Aug</option>
+                                        <option value="9">Sep</option>
+                                        <option value="10">Oct</option>
+                                        <option value="11">Nov</option>
+                                        <option value="12">De</option>
+                                    </select>
+                                    
+                                    <select class="form-control text-info py-1 w-24 text-xs font-semibold" name="timeFormat" id="timeFormat6">
+                                        <option value="2022">2022</option>
+                                        <option value="2023">2023</option>
+                                        <option value="2024">2024</option>
+                                    </select>    
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card-body">
+                            <ul>
+                                <li class="flex items-center justify-between mb-4">
+                                    <div class="inline-flex items-center">
+                                        <span class="bg-primary-2 text-primary font-bold px-3 py-1 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors mr-2">1</span>
+                                        <img class="rounded-std-1/2 h-8 w-8 object-cover" src="./public/assets/images/user/Image1.jpg" alt="logo">
+                                        <span class="ml-2 text-base font-semibold">Esther Howard</span>
+                                    </div>
+                                    <h4 class="text-base font-semibold">$25,000</h4>
+                                </li>
+                                <li class="flex items-center justify-between mb-4">
+                                    <div class="inline-flex items-center">
+                                        <span class="bg-primary-2 text-primary font-bold px-3 py-1 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors mr-2">2</span>
+                                        <img class="rounded-std-1/2 h-8 w-8 object-cover" src="./public/assets/images/user/Image2.jpg" alt="logo">
+                                        <span class="ml-2 text-base font-semibold">Leslie Alexander</span>
+                                    </div>
+                                    <h4 class="text-base font-semibold">$18,000</h4>
+                                </li>
+                                <li class="flex items-center justify-between mb-4">
+                                    <div class="inline-flex items-center">
+                                        <span class="bg-primary-2 text-primary font-bold px-3 py-1 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors mr-2">3</span>
+                                        <img class="rounded-std-1/2 h-8 w-8 object-cover" src="./public/assets/images/user/Image3.jpg" alt="logo">
+                                        <span class="ml-2 text-base font-semibold">Jenny Wilson</span>
+                                    </div>
+                                    <h4 class="text-base font-semibold">$14,000</h4>
+                                </li>
+                                <li class="flex items-center justify-between mb-4">
+                                    <div class="inline-flex items-center">
+                                        <span class="bg-primary-2 text-primary font-bold px-3 py-1 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors mr-2">4</span>
+                                        <img class="rounded-std-1/2 h-8 w-8 object-cover" src="./public/assets/images/user/Image4.jpg" alt="logo">
+                                        <span class="ml-2 text-base font-semibold">Ronald Richards</span>
+                                    </div>
+                                    <h4 class="text-base font-semibold">$10,000</h4>
+                                </li>
+                                <li class="flex items-center justify-between mb-4">
+                                    <div class="inline-flex items-center">
+                                        <span class="bg-primary-2 text-primary font-bold px-3 py-1 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors mr-2">5</span>
+                                        <img class="rounded-std-1/2 h-8 w-8 object-cover" src="./public/assets/images/user/Image5.jpg" alt="logo">
+                                        <span class="ml-2 text-base font-semibold">Annette Black</span>
+                                    </div>
+                                    <h4 class="text-base font-semibold">$8,000</h4>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- Recent Activity -->
+                    <div class="card col-span-1 lg:col-span-2 xxl:col-span-3">
+                        <div class="card-header">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center justify-between">
+                                <div>
+                                    <h4 class="text-lg font-semibold text-secondary">Recent Activity</h4>
+                                </div>
+                                <div class="inline-flex items-center justify-start lg:justify-end">
+                                    <input type="date" class="text-info px-3 py-1 rounded-std-1/2 border border-primary-1 mr-2 text-xs" id="date">
+                                    <div class="flex items-center">
+                                        <label class="text-info mr-2 mb-0">Show</label>
+                                        <select class="form-control text-info py-1 w-16 text-xs font-semibold" id="timeFormat7">
+                                            <option value="4">4</option>
+                                            <option value="25">20</option>
+                                            <option value="50">500</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                
+                        <div class="card-body">
+                            <div class="overflow-x-auto">
+                                <table class="border-collapse text-left w-full">
+                                    <thead>
+                                        <tr>
+                                            <th class="text-secondary border-t border-primary-1 py-2 min-w-[16rem]">User</th>
+                                            <th class="text-secondary border-t border-primary-1 py-2 min-w-[10rem]">Date & Time</th>
+                                            <th class="text-secondary border-t border-primary-1 py-2 min-w-[10rem]">Duration</th>
+                                            <th class="text-secondary border-t border-primary-1 py-2 min-w-[10rem]">Commission</th>
+                                            <th class="text-secondary border-t border-primary-1 py-2 min-w-[10rem]">Status</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>At risk repeats</td>
+                                            <td>2 Auto sync</td>
+                                            <td>38,582 USD</td>
+                                            <td>22,506</td>
+                                            <td class="border-y border-primary-1 py-2">
+                                                <span class="py-1 px-2 bg-success-1 text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex w-24 items-center justify-center text-[15px] font-semibold">Successful</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>High spenders</td>
+                                            <td>6 Auto sync</td>
+                                            <td>35,957 USD</td>
+                                            <td>65,459</td>
+                                            <td class="border-y border-primary-1 py-2">
+                                                <span class="py-1 px-2 bg-warning-1 text-warning hover:text-white hover:bg-warning rounded-std transition-colors duration-500 inline-flex w-24 items-center justify-center text-[15px] font-semibold">Pending</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Most likely to buy</td>
+                                            <td>0 Auto sync</td>
+                                            <td>30,291 USD</td>
+                                            <td>98,749</td>
+                                            <td class="border-y border-primary-1 py-2">
+                                                <span class="py-1 px-2 bg-success-1 text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex w-24 items-center justify-center text-[15px] font-semibold">Successful</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Win black high value</td>
+                                            <td>5 Auto sync</td>
+                                            <td>10,364 USD</td>
+                                            <td>58,651</td>
+                                            <td class="border-y border-primary-1 py-2">
+                                                <span class="py-1 px-2 bg-success-1 text-success hover:text-white hover:bg-success rounded-std transition-colors duration-500 inline-flex w-24 items-center justify-center text-[15px] font-semibold">Successful</span>
+                                            </td>
+                                        </tr>
+                
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Recent Activity -->
+                </div>
+            </div>
+
+        </aside>
+        <!-- Main Body -->
+    </div>
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <!-- Main Js Config -->
+    <script src="./public/assets/js/main.js"></script>
+    <!-- Chart Config -->
+    <script src="./public/lib/apexcharts/apexcharts.min.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            "use strict";
+            const Performance = document.querySelector("#d2c_NetWorth") ?? "";
+
+            if (Performance == "") {
+                return false;
+            } else {
+                var options = {
+                    series: [{
+                        name: 'Net Worth',
+                        data: [31, 40, 28, 51, 42, 109, 100]
+                    }],
+                    chart: {
+                        height: 300,
+                        type: 'area',
+                        toolbar: false,
+                        fontFamily: 'Open Sans',
+                        foreColor: '#B1A8B9'
+                    },
+                    colors: ['#774AA4'],
+                    dataLabels: {
+                        enabled: false
+                    },
+                    stroke: {
+                        curve: 'smooth',
+                        width: 2
+                    },
+                    fill:{
+                        opacity:1
+                    },
+                    xaxis: {
+                        type: 'datetime',
+                        categories: [
+                            "2018-09-19T00:00:00.000Z",
+                            "2018-09-19T01:30:00.000Z",
+                            "2018-09-19T02:30:00.000Z",
+                            "2018-09-19T03:30:00.000Z",
+                            "2018-09-19T04:30:00.000Z",
+                            "2018-09-19T05:30:00.000Z",
+                            "2018-09-19T06:30:00.000Z"
+                        ],
+                        labels: {
+                            style: {
+                                colors: '#B1A8B9',
+                                fontSize: '14px',
+                                fontWeight: 600,
+                            }
+                        }
+                    },
+                    yaxis:{
+                        labels: {
+                            style: {
+                                colors: '#B1A8B9',
+                                fontSize: '14px',
+                                fontWeight: 600,
+                            }
+                        }
+                    },
+                    grid: {
+                        show: true,
+                        borderColor: '#E4DBED',
+                    },
+                };
+
+                // Create the chart
+                var chart = new ApexCharts(Performance, options);
+                chart.render();
+            }
+        });
+        
+        document.addEventListener("DOMContentLoaded", function () {
+            "use strict";
+            const Performance = document.querySelector("#d2c_Performance") ?? "";
+
+            if (Performance == "") {
+                return false;
+            } else {
+                var options = {
+                    series: [{
+                        data: [5, 7, 10, 4, 7, 2, 4, 7, 5, 3, 6, 10]
+                    }],
+                    chart: {
+                        type: 'bar',
+                        height: 300,
+                        toolbar: {
+                            autoSelected: 'pan',
+                            show: false
+                        },
+                        zoom: {
+                            enabled: false
+                        },
+                        fontFamily: 'Open Sans',
+                        foreColor: '#B1A8B9'
+                    },
+                    colors: ['#66418c'],
+                    plotOptions: {
+                        bar: {
+                            borderRadius: 4,
+                            columnWidth: '40%',
+                        }
+                    },
+                    dataLabels: {
+                        enabled: false
+                    },
+                    fill:{
+                        opacity:1
+                    },
+                    xaxis: {
+                        categories: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                        labels: {
+                            style: {
+                                colors: '#B1A8B9',
+                                fontSize: '14px',
+                                fontWeight: 600,
+                            }
+                        }
+                    },
+                    yaxis:{
+                        labels: {
+                            formatter: function (y) {
+                                return y.toFixed(0) + "k";
+                            },
+                            style: {
+                                colors: '#B1A8B9',
+                                fontSize: '14px',
+                                fontWeight: 600,
+                            }
+                        }
+                    },
+                    grid: {
+                        show: true,
+                        borderColor: '#E4DBED',
+                    },
+                    states: {
+                        normal: {
+                            filter: {
+                                type: 'lighten',
+                                value: 0.75,
+                            }
+                        },
+                        hover: {
+                            filter: {
+                                type: 'lighten',
+                                value: 0,
+                            }
+                        },
+                    }
+                };
+                // Create the chart
+                var chart = new ApexCharts(Performance, options);
+                chart.render();
+            }
+        });
+        
+
+        (() => {
+            'use strict';
+            const Chart = document.querySelector('#d2c_NewUser') ?? '';
+            if (Chart == '') {
+                return false;
+            } else {
+                var options = {
+                    series: [
+                        {
+                            name: 'Workflow',
+                            data: [
+                                ['2023-05-01', 130],
+                                ['2023-05-02', 120],
+                                ['2023-05-03', 140],
+                                ['2023-05-04', 131],
+                                ['2023-05-05', 147],
+                                ['2023-05-06', 152],
+                                ['2023-05-07', 161],
+                                ['2023-05-08', 152],
+                                ['2023-05-09', 141],
+                                ['2023-05-10', 144],
+                                ['2023-05-11', 154],
+                                ['2023-05-12', 166],
+                                ['2023-05-13', 176],
+                                ['2023-05-14', 187],
+                                ['2023-05-15', 198],
+                                ['2023-05-16', 210],
+                                ['2023-05-17', 196],
+                                ['2023-05-18', 207],
+                                ['2023-05-19', 200],
+                                ['2023-05-20', 187],
+                                ['2023-05-21', 192],
+                                ['2023-05-22', 204],
+                                ['2023-05-23', 193],
+                                ['2023-05-24', 204],
+                                ['2023-05-25', 193],
+                                ['2023-05-26', 204],
+                                ['2023-05-27', 208],
+                                ['2023-05-28', 196],
+                                ['2023-05-29', 193],
+                                ['2023-05-30', 178],
+                                ['2023-05-31', 204],
+                                ['2023-06-01', 218],
+                                ['2023-06-02', 211],
+                                ['2023-06-03', 218],
+                                ['2023-06-04', 216],
+                                ['2023-06-05', 197],
+                                ['2023-06-06', 190],
+                                ['2023-06-07', 179],
+                                ['2023-06-08', 172],
+                                ['2023-06-09', 158],
+                                ['2023-06-10', 159],
+                                ['2023-06-11', 147],
+                                ['2023-06-12', 152],
+                                ['2023-06-13', 137],
+                                ['2023-06-14', 136],
+                                ['2023-06-15', 123],
+                                ['2023-06-16', 112],
+                                ['2023-06-17', 99],
+                                ['2023-06-18', 100],
+                                ['2023-06-19', 95],
+                                ['2023-06-20', 105],
+                                ['2023-06-21', 116],
+                                ['2023-06-22', 125],
+                                ['2023-06-23', 124],
+                                ['2023-06-24', 133],
+                                ['2023-06-25', 129],
+                                ['2023-06-26', 116],
+                                ['2023-06-27', 119],
+                                ['2023-06-28', 109],
+                                ['2023-06-29', 115],
+                                ['2023-06-30', 111],
+                                ['2023-07-01', 96],
+                                ['2023-07-02', 104],
+                                ['2023-07-03', 102],
+                                ['2023-07-04', 116],
+                                ['2023-07-05', 126],
+                                ['2023-07-06', 117],
+                                ['2023-07-07', 130],
+                                ['2023-07-08', 124],
+                                ['2023-07-09', 126],
+                                ['2023-07-10', 131],
+                                ['2023-07-11', 143],
+                                ['2023-07-12', 130],
+                                ['2023-07-13', 116],
+                                ['2023-07-14', 118],
+                                ['2023-07-15', 122],
+                            ],
+                        },
+                    ],
+                    chart: {
+                        type: 'area',
+                        fontFamily: 'Open Sans',
+                        foreColor: '#B1A8B9',
+                        height: 230,
+                        stacked: false,
+                        zoom: {
+                            enabled: false,
+                        },
+                        toolbar: {
+                            show: false,
+                        },
+                    },
+                    colors: ['#774AA4'],
+                    dataLabels: {
+                        enabled: false,
+                    },
+                    markers: {
+                        size: 0,
+                    },
+                    subtitle: {
+                        text: 'Today',
+                        align: 'left',
+                        margin: 10,
+                        offsetX: 0,
+                        offsetY: 0,
+                        floating: false,
+                        style: {
+                            fontSize: '12px',
+                            color: '#B1A8B9',
+                            fontWeight:600,
+                            fontFamily: 'Open Sans',
+                        },
+                    },
+                    title: {
+                        text: '16,468',
+                        align: 'left',
+                        margin: 10,
+                        offsetX: 0,
+                        offsetY: 20,
+                        floating: false,
+                        style: {
+                            fontSize: '18px',
+                            color: '#774AA4',
+                            fontWeight:600,
+                            fontFamily: 'Open Sans',
+                        },
+                    },
+                    grid:{
+                        borderColor: '#EAF0F0',
+                        show: true,
+                        xaxis: {
+                            lines: {
+                                show: false
+                            }
+                        },   
+                        yaxis: {
+                            lines: {
+                                show: true
+                            }
+                        },
+                    },
+                    fill:{
+                        type: 'gradient',
+                        gradient: {
+                            shadeIntensity: 1,
+                            inverseColors: false,
+                            opacityFrom: .6,
+                            opacityTo: .3,
+                            stops: [10, 100, 50],
+                        },
+                    },
+                    stroke: {
+                        width: 2,
+                    },
+                    xaxis: {
+                        type: 'datetime',
+                        labels: {
+                            style: {
+                                fontSize: '13px',
+                                fontWeight: 600,
+                                colors:'#B1A8B9',
+                                fontFamily: 'Open Sans',
+                            },
+                        },
+                        axisBorder: {
+                            show: false,
+                        },
+                        axisTicks: {
+                            show: false,
+                        },
+                    },
+                    yaxis: {
+                        labels:{
+                            show:false
+                        },
+                    },
+                };
+
+                var chart = new ApexCharts(Chart, options);
+                chart.render();
+            }
+        })();
+            
+        document.addEventListener("DOMContentLoaded", function () {
+            ("use strict");
+            const Donut = document.querySelector("#d2c_respondChart") ?? "";
+
+            if (Donut == "") {
+                return false;
+            } else {
+                var options = {
+                    series: [35.07, 58.08, 6.05],
+                    chart: {
+                        type: "donut",
+                        height: 200,
+                        foreColor: '#B1A8B9',
+                        fontFamily: 'Open Sans',
+                    },
+                    colors: ["#37234B", "#774AA4", "#E4DBED"],
+                    stroke: {
+                        width: 0,
+                    },
+                    dataLabels: {
+                        enabled: false,
+                    },
+                    labels: ["Male - 58.08", "Female - 35.07", "Other - 6.05"],
+                    legend: {
+                        show: true,
+                        position: "right",
+                        horizontalAlign: "right",
+                        offsetX: 0,
+                        offsetY: 50,
+                        fontFamily: 'Open Sans',
+                        fontSize:'14px',
+                        fontWeight:600,
+                        labels: {
+                            colors: ['#7B7B7B'],
+                        },
+                    },
+                    responsive: [
+                        {
+                            breakpoint: 480,
+                            options: {
+                                legend: {
+                                    position: "bottom",
+                                    horizontalAlign: "center",
+                                    offsetY: 0,
+                                },
+                            },
+                        },
+                    ],
+                };
+
+                var chart = new ApexCharts(Donut, options);
+                chart.render();
+            }
+        });
+    </script>
+</body>
+
+</html>
+
+<!--
+    Template Name: {{DataAI - Free Data Analytics Tailwind CSS Dashboard Template}}
+    Template URL: {{https://designtocodes.com/product/dataai-data-analytics-tailwind-css-dashboard-template/}}
+    Description: {{DataAI is a professional and developer-friendly free data analytics Tailwind CSS dashboard template. Start developing limitless customized projects!}}
+    Author: DesignToCodes
+    Author URL: https://www.designtocodes.com
+    Text Domain: {{ DataAI }} 
+-->

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="robots" content="index, follow">
+    <meta name="og:title" property="og:title" content="DataAI - Free Data Analytics Tailwind CSS Dashboard Template">
+	<meta property="og:image" content="https://designtocodes.com/wp-content/uploads/2023/12/DataAI-Free-Data-Analytics-Tailwind-CSS-Dashboard-Template.jpg">
+	<meta name="og:description" content="DataAI is a professional and developer-friendly free data analytics Tailwind CSS dashboard template. Start developing limitless customized projects!">
+    <link rel="icon" href="../public/assets/images/logo/favicon.png" type="image/gif" sizes="16x16">
+    <title>Display Performance </title>
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="../public/lib/fontawesome/css/all.min.css">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Style -->
+    <link rel="stylesheet" href="../public/assets/css/style.css">
+</head>
+
+<body class="bg-primary-3 text-base">
+    <!-- Preloader Start -->
+    <div class="preloader h-full fixed w-full z-50 bg-white transition duration-300">
+        <img src="../public/assets/images/logo/logo.png" class="max-w-[20rem] block absolute top-2/4 left-2/4 transform -translate-x-2/4 -translate-y-2/4" alt="Logo">
+    </div>
+    <!-- Preloader End -->
+    <div class="flex flex-no-wrap">
+
+        <!-- Sidebar starts -->
+        <aside class="bg-white w-80 pt-8 fixed lg:relative bg-gray-800 h-screen lg:flex flex-col justify-between -translate-x-full lg:translate-x-0 transition-transform duration-500 z-20" id="sidebar">
+            <nav class="px-8">
+                <div class="flex items-center justify-between">
+                    <a href="../index.html">
+                        <img class="max-w-[7rem]" src="../public/assets/images/logo/logo.png" alt="Logo">
+                    </a>
+                    <button id="closeSideBar" class="text-primary lg:hidden">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+
+                <ul class="mt-10">
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="../index.html" class="nav-link">
+                            <span class="flex items-center text-base"><i class="fas fa-home w-6 flex items-center"></i> Overview </span>
+                        </a>
+                    </li>
+
+                    
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown1">
+                            <span class="flex items-center text-base"><i class="fas fa-layer-group w-6 flex items-center"></i> Reports</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element1">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/sales-report.html">Sales Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/marketing-report.html">Marketing Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/financial.html">Financial Report</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/client-insights.html">Client Insights</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown2">
+                            <span class="flex items-center text-base"><i class="fas fa-chart-pie w-6 flex items-center"></i> Analytics</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element2">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/trend.html">Trend Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/cohort.html">Cohort Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/funnel.html">Funnel Analytics</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/segments.html">Segments</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown3">
+                            <span class="flex items-center text-base"><i class="fas fa-database w-6 flex items-center"></i> Data Sources</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element3">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/sales.html">Sales Data</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/marketing.html">Marketing Data</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/client.html">Client Data</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link active" data-toggler="active" data-d2c-dropdown="dropdown4">
+                            <span class="flex items-center text-base"><i class="fas fa-cog w-6 flex items-center"></i> Setting</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2" data-d2c-dropdownItem="down-element4">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/general-setting.html">General Setting</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500 active" href="../pages/display-parformance.html">Display Performance</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/datasource.html">Data Sources</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/security.html">Security</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown5">
+                            <span class="flex items-center text-base"><i class="fas fa-question-circle w-6 flex items-center"></i> Help</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element5">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/documentation.html">Documentation</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/support.html">Support</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/faq.html">FAQ</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500 capitalize" href="../pages/profile.html">profile</a>
+                            </li>
+                        </ul>
+                    </li>
+                <!-- Menu Item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="../pages/landing.html" class="nav-link">
+                            <span class="flex items-center text-base"><i class="fas fa-file w-6 flex items-center"></i> landing page</span>
+                        </a>
+                    </li>
+                    <!-- menu item -->
+                    <!-- menu item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="../pages/blank.html" class="nav-link">
+                            <span class="flex items-center text-base"><i class="far fa-file w-6 flex items-center"></i> Blank Page </span>
+                        </a>
+                    </li>
+                    <!-- menu item -->
+                    <li class="w-full py-3 relative ">
+                        <a href="#" class="nav-link" data-toggler="active" data-d2c-dropdown="dropdown5">
+                            <span class="flex items-center text-base"><i class="fas fa-unlock-alt w-6 flex items-center"></i> Authentication</span>
+                        </a>
+
+                        <!-- Sub Menu -->
+                        <ul class="ml-6 mt-2 hidden" data-d2c-dropdownItem="down-element5">
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/login.html">Login</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500" href="../pages/registration.html">SignUp</a>
+                            </li>
+                            <li>
+                                <a class="text-global font-semibold hover:text-primary text-base flex items-center py-1 transition-colors duration-500 capitalize" href="../pages/forgot.html">Forget Password</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Pro Banner -->
+            <div class="p-6">
+                <div class="bg-primary bg-[url('../../../public/assets/images/pro-shep.png')] bg-no-repeat bg-cover text-center w-full rounded-std px-4 py-6">
+                    <img class="w-10 mx-auto mb-3 object-cover" src="../public/assets/images/logo/logo-sm-white.png" alt="logo">
+                    <h5 class="text-xl text-white font-bold mb-2">Data Ai Pro</h5>
+                    <p class="text-sm text-white mb-3">Get access to all features on Data Ai </p>
+                    <button class="bg-white w-full py-2 rounded-std-1/2 font-semibold text-primary">Upgrade Plan</button>
+                </div>
+            </div>
+            <!-- Pro Banner -->
+
+
+
+        </aside>
+
+        <!-- Main Body -->
+        <aside class="px-4 md:px-6 lg:px-8 w-full overflow-y-auto">
+            <!-- Top Navbar -->
+            <nav class="py-2 mt-3">
+                <div class="flex items-center justify-between">
+                    <div class="lg:hidden">
+                        <button class="bg-white text-primary hover:bg-primary hover:text-white rounded-std transition-colors shadow-std py-2 px-3" id="openSideBar">
+                            <i class="fas fa-bars"></i>
+                        </button>
+                    </div>
+
+                    <div class="hidden lg:flex items-center">
+                        <h2 class="text-2xl text-primary font-bold leading-normal">Display Performance</h2>
+                    </div>
+
+                    <div class="flex items-center">
+                        <!-- Search Input -->
+                        <div class="hidden md:flex">
+                            <form class="validation" novalidate>
+                                <div class="bg-white rounded-std flex items-center w-full xl:w-80">
+                                    <input type="text" autocomplete="off" class="bg-white font-normal w-full h-auto flex items-center px-2 py-3 text-sm rounded-std-1/2 border border-transparent focus:outline-none form-control" name="search" placeholder="Search" required data-error-message="Please enter a valid text." >
+
+                                    <span class="bg-white rounded-std p-1">
+                                        <button class="bg-primary-2 text-primary px-3 py-2 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors" type="submit"><i class="fas fa-search"></i></button>
+                                    </span>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="flex md:hidden relative dropdown">
+                            <button class="bg-white text-primary hover:bg-primary hover:text-white rounded-std transition-colors shadow-std py-2 px-3" data-dropdown-label="btn"><i class="fas fa-search"></i></button>
+
+                            <div class="absolute right-0 top-10 hidden border rounded border-primary-1 w-44 mt-2" data-dropdown-item="item">
+                                <form class="validation" novalidate>
+                                    <div class="bg-white rounded-std flex items-center">
+                                        <input type="text" autocomplete="off" class="bg-white font-normal w-full h-auto flex items-center px-2 py-3 text-sm rounded-std-1/2 border border-transparent focus:outline-none form-control" name="search" placeholder="Search" required data-error-message="Please enter a valid text." >
+
+                                        <span class="bg-white rounded-std p-1">
+                                            <button class="bg-primary-2 text-primary px-3 py-2 rounded-std-1/2 hover:bg-primary hover:text-white transition-colors" type="submit"><i class="fas fa-search"></i></button>
+                                        </span>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <!-- Search Input -->
+
+                        <!-- Profile Menu -->
+                        <div class="relative dropdown ml-6">
+                            <button data-dropdown-label="btn" class="flex items-center text-sm  bg-white shadow-std-1/2 p-1 rounded-std focus:outline-none transition duration-150 ease-in-out">
+                                <img class="rounded-std h-8 w-8 object-cover" src="../public/assets/images/avatar/man-1.png" alt="logo" >
+                                <span class="ml-2 text-sm font-semibold hidden lg:block">Leslie Alexander</span>
+                                <span class="ml-2 text-primary">
+                                    <i class="fas fa-chevron-down"></i>
+                                </span>
+                            </button>
+                            <ul class="px-4 w-[10rem] lg:w-full border-t border-primary-1 bg-white absolute rounded-std-b right-0 top-1 text-left shadow-std mt-10 hidden" data-dropdown-item="item">
+                                <li class="text-global hover:text-primary transition-colors duration-500 text-base pt-2">
+                                    <a href="../pages/profile.html">
+                                        <i class="fas fa-user"></i>
+                                        <span class="ml-2">User Profile</span>
+                                    </a>
+                                </li>
+                                <li class="text-global hover:text-primary transition-colors duration-500 text-base pt-2 last:pb-2">
+                                    <a href="#">
+                                        <i class="fas fa-sign-out-alt"></i>
+                                        <span class="ml-2">Log Out</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Profile Menu -->
+
+                    </div>
+                </div>
+            </nav>
+            <!-- Top Navbar -->
+
+
+            <div class="py-6">
+                <div class="grid grid-cols-1 xl:grid-cols-2 gap-6 mb-8">
+                    <div>
+                        <div class="card">
+                            <div class="card-header">
+                                <h4 class="text-xl text-secondary font-semibold mb-4">CSAT This Month</h4>
+
+                                <h1 class="text-4xl xl:text-5xl text-success font-semibold">97%</h1>
+                            </div>
+                            <div class="card-body">
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Wade Warren</span><span>98%</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 98%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Leslie Alexander</span><span>95%</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Jenny Wilson</span><span>87%</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 87%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Brooklyn Simmons</span><span>90%</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="card">
+                            <div class="card-header">
+                                <h4 class="text-xl text-secondary font-semibold mb-4">Call The Month</h4>
+
+                                <h1 class="text-5xl text-success font-semibold">22,584</h1>
+                            </div>
+                            <div class="card-body">
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Wade Warren</span><span>2548</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 55%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Leslie Alexander</span><span>5846</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 62%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Jenny Wilson</span><span>6845</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 75%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Brooklyn Simmons</span><span>2548</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 50%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="card">
+                            <div class="card-header">
+                                <h4 class="text-xl text-secondary font-semibold mb-4">Project Tasks</h4>
+
+                                <h1 class="text-5xl text-danger font-semibold">43%</h1>
+                            </div>
+                            <div class="card-body">
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Custom Follow Up</span><span>45%</span></div>
+                                    <div class="w-full bg-danger-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-danger h-2.5 rounded-std-1/2" style="width: 45%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Survey</span><span>52%</span></div>
+                                    <div class="w-full bg-primary-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-primary h-2.5 rounded-std-1/2" style="width: 52%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Marketing</span><span>20%</span></div>
+                                    <div class="w-full bg-danger-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-danger h-2.5 rounded-std-1/2" style="width: 20%"></div>
+                                    </div>
+                                </div>
+                                <div class="progress mb-4">
+                                    <div class="text-base text-secondary font-semibold flex items-center justify-between mb-2"><span>Testing</span><span>49%</span></div>
+                                    <div class="w-full bg-danger-1 rounded-std-1/2 h-2.5 dark:bg-gray-700">
+                                        <div class="bg-danger h-2.5 rounded-std-1/2" style="width: 49%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="card h-full">
+                            <div class="card-header pb-0">
+                                <h4 class="text-xl text-secondary font-semibold">Upcoming Events</h4>
+                            </div>
+                            <div class="card-body">
+                                <div class="flex items-center justify-between border-t border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">19 September 2023</p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Assets Grouting -3 days</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between border-t border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">30 September 2023 </p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Assets Grouting -3 days </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between border-t border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">7 October 2023 </p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Data selling -15 days </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between border-t border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">25 October 2023 </p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Financials Grouting -6 days </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between border-t border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">12 November 2023 </p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Marketing Grouting -10 days </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between last:border-y border-primary-1">
+                                    <div class="py-3">
+                                        <p class="text-secondary font-bold">28 November 2023 </p>
+                                    </div>
+                                    <div class="py-3">
+                                        <p class="font-medium">Assets Grouting -5 days </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </aside>
+        <!-- Main Body -->
+    </div>
+
+    <!-- jquery -->
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <!-- Main Js Config -->
+    <script src="../public/assets/js/main.js"></script>
+</body>
+
+</html>
+
+<!--
+    Template Name: {{DataAI - Free Data Analytics Tailwind CSS Dashboard Template}}
+    Template URL: {{https://designtocodes.com/product/dataai-data-analytics-tailwind-css-dashboard-template/}}
+    Description: {{DataAI is a professional and developer-friendly free data analytics Tailwind CSS dashboard template. Start developing limitless customized projects!}}
+    Author: DesignToCodes
+    Author URL: https://www.designtocodes.com
+    Text Domain: {{ DataAI }} 
+-->
